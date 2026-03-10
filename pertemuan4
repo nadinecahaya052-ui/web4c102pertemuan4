@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>pertemuan 4</title>
+<tubuh>
+<body style="background-color:purple;">
+
+<h1 style="background-color:powderblue;text-align:center;font-family:verdana;">Nadine Cahaya Oktavia</h1>
+<p style="background-color:white;font-size:200%;text-align:center;font-family:courier;color:red;">240631100102</p>
+<p style="background-color:white;text-align:center;font-size:200%;">4C</p>
+<p style="background-color:white;text-align:center;font-size:200%;">Pemrograman Web</p>
+
+<h1>HTML Links</h1>
+
+<p><a href="https://www.w3schools.com/">Visit W3Schools.com!</a></p>
+<P><A href="https://siakad.trunojoyo.ac.id">nadine cahaya oktavia</A></P>
+
+</tubuh>
+</html>
